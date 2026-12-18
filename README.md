@@ -11,3 +11,21 @@
 6. **[Модуль 6. Архитектура API, шлюзы и Service Mesh](modules/06_api_architecture.md)** (*Гоф, Брайант, Оберн*)
 7. **[Модуль 7. Enterprise Architecture и управление ИТ](modules/07_enterprise_architecture.md)** (*Вадим Алджанов*)
 8. **[Модуль 8. Архитектура Transformer и ML-сервисы](modules/08_transformers_and_mlops.md)** (*Йылдырым, Асгари-Ченаглу*)
+
+---
+
+## Единое инженерное портфолио на GitHub
+
+### 1. [ai-for-network-engineers](https://github.com) — AI-автоматизация и безопасный NetOps
+- **Стек:** Python, Ollama (Local LLM), Pydantic, Jinja2, TextFSM / NTC-Templates, MCP SDK v2, Containerlab, Batfish, Docker, GitHub Actions.
+- **Реализовано:** локальный контур анализа сетевых конфигураций и логов (Cisco IOS / Junos), парсинг CLI-выводов, проверка пересечений подсетей (`ipaddress`), `allow-list` read-only команд, автоматическое вырезание секретов и псевдонимизация IP (`ConfigRedactor`), собственный MCP-сервер для живых маршрутизаторов, статический анализ (`Batfish`) и блокирующий CI/CD-пайплайн.
+
+### 2. [system_design](https://github.com) — Проектирование высоконагруженных распределённых систем
+- **Стек:** System Design, OpenAPI 3.0, DBML, Mermaid, Cassandra, PostgreSQL, Redis, Kafka, S3/CDN.
+- **Реализовано:**
+  - **Мессенджер (WhatsApp, 200M DAU):** 6 итераций архитектуры от расчёта RPS/Storage до Polyglot Persistence (`Cassandra` + `Sharded PostgreSQL` + `Redis`), кворумной и полусинхронной репликации, `Transactional Outbox`, кросс-девайсной синхронизации (`AckRead`) и отказоустойчивости (`Circuit Breaker`, `Graceful Degradation`).
+  - **Социальная сеть (ВКонтакте, 50M DAU):** спецификация REST API (OpenAPI 3.0), ER-модель БД (DBML) с шардированием (`4096 VBuckets` + `Debezium CDC`) и расчёт дисков на 5 лет.
+
+### 3. [software-engineering-fullstack-course](https://github.com) — Фундаментальная программная и системная инженерия
+- **Стек:** Python, FastAPI, Docker, Locust, GitHub Actions, Алгоритмы, Сети Петри, TOGAF / TCO.
+- **Реализовано:** 8 практических модулей от 16-битного АЛУ на вентилях `NAND` и ассемблера Hack до оптимизированного `Union-Find`, верификации параллельных процессов на Сетях Петри (поиск deadlocks), защитного программирования (баррикады и табличные методы), `Fake`-тестов в стиле `DAMP`, `Feature Flags`, `Token Bucket Rate Limiter`, `Contract Testing`, расчёта 3-летнего `TCO`, `Self-Attention` и контейнеризованного `FastAPI`-сервиса с тестом `Locust`.
