@@ -26,3 +26,4 @@ jobs:
           python3 labs/module_04/table_driven_pricing.py
           python3 labs/module_05/fake_vs_mock_tests.py
           python3 labs/module_05/feature_flags.py
+          python3 labs/module_06/contract_and_gateway.py
