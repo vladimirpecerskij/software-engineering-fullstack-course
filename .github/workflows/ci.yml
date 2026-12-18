@@ -1,0 +1,28 @@
+name: Full-Stack Engineering Labs CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-all-modules:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Labs Module 1 to 5
+        run: |
+          python3 labs/module_01/nand_alu.py
+          python3 labs/module_01/hack_assembler.py
+          python3 labs/module_02/union_find_benchmark.py
+          python3 labs/module_02/dijkstra_and_kmp.py
+          python3 labs/module_03/petri_reachability.py
+          python3 labs/module_03/producer_consumer_petri.py
+          python3 labs/module_04/barricade_and_contracts.py
+          python3 labs/module_04/table_driven_pricing.py
+          python3 labs/module_05/fake_vs_mock_tests.py
+          python3 labs/module_05/feature_flags.py
