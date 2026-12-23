@@ -1,5 +1,7 @@
 # Full-Stack Software & Systems Engineering Course
 
+[![Full-Stack Engineering Labs CI](https://github.comsoftware-engineering-fullstack-course/actions/workflows/ci.yml/badge.svg)](https://github.comsoftware-engineering-fullstack-course/actions/workflows/ci.yml)
+
 Синтезированный практический курс на основе 8 фундаментальных инженерных книг — от аппаратной логики процессора до распределённых API, ML-продакшена и корпоративной архитектуры (без дублирования тем).
 
 ## Программа курса (8 модулей)
